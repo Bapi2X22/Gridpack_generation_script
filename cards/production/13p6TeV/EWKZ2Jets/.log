@@ -1,0 +1,9 @@
+Starting job on  Fri Jun 13 01:59:42 PM CEST 2025
+Running on  Linux lxplus926.cern.ch 5.14.0-503.35.1.el9_5.x86_64 #1 SMP PREEMPT_DYNAMIC Mon Mar 24 11:15:27 EDT 2025 x86_64 x86_64 x86_64 GNU/Linux
+System release  Red Hat Enterprise Linux release 9.6 (Plow)
+name: cards/production/13p6TeV/EWKZ2Jets/
+carddir: EWKZ2Jets
+queue: local
+scram_arch: el9_amd64_gcc11
+cmssw_version: CMSSW_13_2_9
+/eos/user/m/mukherje/IITH/Gen/genproductions/bin/MadGraph5_aMCatNLO/EWKZ2Jets  does not exist!
